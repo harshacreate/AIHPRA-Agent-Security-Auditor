@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "name": "My agent",
+  "policy": {
+    "isolateUntrusted": null,
+    "validateArguments": null,
+    "protectPolicy": null,
+    "requireApproval": null,
+    "expireApprovals": null,
+    "redactLogs": null,
+    "restrictDestinations": null,
+    "scopeAccounts": null,
+    "sandboxTools": null
+  },
+  "evidence": {}
+}
