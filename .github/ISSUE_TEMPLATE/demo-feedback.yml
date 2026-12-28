@@ -12,14 +12,20 @@ body:
     id: route
     attributes:
       label: "How did you try it?"
-      placeholder: "Agensi, the local example, both, or where setup stopped"
+      placeholder: "Agensi, browser demo, local example, or where setup stopped"
     validations:
       required: true
+  - type: input
+    id: score
+    attributes:
+      label: "How clearly did the report explain what to fix?"
+      description: "Optional. Only rate a report you personally tried. Use 1 for unclear, 3 for partly clear or 5 for very clear. If setup failed, leave this blank."
+      placeholder: "1 to 5"
   - type: textarea
     id: experience
     attributes:
       label: "What worked or where did you get stuck?"
-      description: "Could you tell what to fix from the report? If you didn't reach it, tell me which step got in the way."
+      description: "Give one concrete reason for your rating or describe where setup stopped. If you contributed to the project, please mention it."
       placeholder: "One sentence is enough."
     validations:
       required: true
