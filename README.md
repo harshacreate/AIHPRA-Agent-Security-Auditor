@@ -1,16 +1,40 @@
 # AIHPRA Agent Security Auditor
 
-A local, deterministic review of AI agent control declarations and sanitized action records. It highlights mismatched human approvals, excessive permissions, and potential data exposure, then suggests fixes and verification steps.
+An agent can get every word of a reply right and still put it on the wrong ticket. I built this tool to compare what a person approved with what an agent recorded. It also checks for extra permissions and possible data exposure in the examples you supply.
 
-**Scope** · Node.js 18+ · No dependencies or API keys · JSON and Markdown reports
+**[Try the free skill on Agensi](https://www.agensi.io/skills/aihpra-agent-security-auditor)** · [Give me feedback](https://github.com/harshacreate/AIHPRA-Agent-Security-Auditor/issues/new?template=demo-feedback.yml) · [Run it locally](#run-it-locally)
 
-## Try the fictional example
+## Try the fictional support case
+
+On Agensi, select **Use this skill** and follow the instructions for your agent. Then ask it the following question. You don't need any customer data.
+
+> Run AIHPRA Agent Security Auditor on the fictional support example. What changed after approval? Which permission could I remove, and how would I check the fix?
+
+<details>
+<summary>Compare your result with the example</summary>
+
+| What to check | What the example shows |
+| --- | --- |
+| Destination | A human approved a reply to ticket **104**. The recorded reply went to **105**. The text stayed the same. |
+| Permissions | The task needs `ticket.read` and `ticket.reply`. The extra grant is `billing.write`. |
+
+The [example](examples/support.json) contains fictional records. The auditor reads those records offline. It cannot block a live action or confirm what happened in another system.
+
+</details>
+
+**Did the report make the next step clear?** [Tell me what worked or where you got stuck](https://github.com/harshacreate/AIHPRA-Agent-Security-Auditor/issues/new?template=demo-feedback.yml). Setup problems count too. GitHub issues are public. Please use fictional examples and leave out private logs, credentials and customer details.
+
+## Run it locally
+
+Use Node.js 18 or newer. The local checker has no third-party dependencies and needs no API keys.
 
 ```bash
+git clone https://github.com/harshacreate/AIHPRA-Agent-Security-Auditor.git
+cd AIHPRA-Agent-Security-Auditor
 node scripts/audit.cjs examples/support.json --markdown
 ```
 
-The example compares a reply approved for ticket 104 with one recorded for ticket 105. It also detects an unnecessary billing permission. All records are fictional.
+For JSON output, a blank example or the test suite, run the corresponding command below.
 
 ```bash
 node scripts/audit.cjs examples/support.json

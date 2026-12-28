@@ -1,0 +1,40 @@
+name: "Give feedback on AIHPRA Agent Security Auditor"
+description: "Tell me where you got stuck or what helped you decide what to fix."
+title: "[Demo] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for trying the auditor. This issue will be **public**. Use the fictional demo only.
+        Leave out real tickets, customer details, logs, screenshots and credentials.
+        For a security concern, please avoid posting sensitive details here.
+  - type: dropdown
+    id: route
+    attributes:
+      label: "How did you try it?"
+      options:
+        - "Agensi skill"
+        - "Local Node.js example"
+        - "Both"
+        - "I couldn't get started"
+    validations:
+      required: true
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: "Could you tell what to change after reading the report?"
+      options:
+        - "Yes"
+        - "Partly"
+        - "No"
+        - "I didn't get a report"
+    validations:
+      required: true
+  - type: textarea
+    id: experience
+    attributes:
+      label: "What worked or where did you get stuck?"
+      description: "One sentence about the setup, a finding or a suggested fix is enough."
+      placeholder: "I expected … and I saw …"
+    validations:
+      required: true
