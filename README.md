@@ -2,11 +2,13 @@
 
 An agent can get every word of a reply right and still put it on the wrong ticket. I built this tool to compare what a person approved with what an agent recorded. It also checks for extra permissions and possible data exposure in the examples you supply.
 
-**[Try the free skill on Agensi](https://www.agensi.io/skills/aihpra-agent-security-auditor)** · [Give me feedback](https://github.com/harshacreate/AIHPRA-Agent-Security-Auditor/issues/new?template=demo-feedback.yml) · [Run it locally](#run-it-locally)
+**[Try the browser demo](https://harshacreate.github.io/harshacreate/agent-auditor/)** · [Free skill on Agensi](https://www.agensi.io/skills/aihpra-agent-security-auditor) · [Run it locally](#run-it-locally) · [Share feedback](https://github.com/harshacreate/AIHPRA-Agent-Security-Auditor/issues/new?template=demo-feedback.yml)
 
 ## Try the fictional support case
 
-On Agensi, select **Use this skill** and follow the instructions for your agent. Then ask it the following question. You don't need any customer data.
+**No setup needed.** [Run the 12 checks in your browser](https://harshacreate.github.io/harshacreate/agent-auditor/). Change one detail at a time and watch the report update. I’d like to know how clearly it explains what to fix. After trying it, you can give a score from 1 to 5 and tell me why.
+
+**Using your own agent?** On Agensi, select **Use this skill** and follow the instructions for your agent. Then try this prompt with the fictional example.
 
 > Run AIHPRA Agent Security Auditor on the fictional support example. What changed after approval? Which permission could I remove, and how would I check the fix?
 
